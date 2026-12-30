@@ -31,3 +31,11 @@ Word 文档（.docx）创建与编辑：按样式生成带标题、分节和表�
 [Skill 仓库](https://github.com/chymbyted/skill-r0003-p163)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0003-p163/releases/latest/download/skill.zip)
+
+## spreadsheet-reconcile
+
+表格对账与报表处理技能：多表核对、公式化汇总、差异清单生成（基于 xlsx 工作簿）
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p171)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p171/releases/latest/download/skill.zip)
