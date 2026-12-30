@@ -8,3 +8,11 @@ Formatting resources for 3P updates, company newsletters, FAQ answers, status re
 [Skill 仓库](https://github.com/chymbyted/skill-r0003-p46)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0003-p46/releases/latest/download/skill.zip)
+
+## xlsx
+
+Spreadsheet skill: read and summarize tabular data, build .xlsx reports with SUMIFS formulas, recalculate and verify workbooks.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p68)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p68/releases/latest/download/skill.zip)
