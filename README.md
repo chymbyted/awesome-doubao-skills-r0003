@@ -11,12 +11,11 @@ Formatting resources for 3P updates, company newsletters, FAQ answers, status re
 
 ## xlsx
 
-Spreadsheet skill: read and summarize tabular data, build .xlsx reports with SUMIFS formulas, recalculate and verify workbooks.
+处理 Excel 表格：读取、编辑、生成带 SUMIFS 等公式的 .xlsx 汇总报表，并用 LibreOffice 重算校验公式结果。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0003-p88)
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p136)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0003-p88/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p136/releases/latest/download/skill.zip)
 ## docx
 
 Word 文档（.docx）创建与编辑：按样式生成带标题、分节和表格的 Word 文档，并校验 OOXML 版式
