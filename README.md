@@ -39,3 +39,11 @@ Word 文档（.docx）创建与编辑：按样式生成带标题、分节和表�
 [Skill 仓库](https://github.com/chymbyted/skill-r0003-p171)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0003-p171/releases/latest/download/skill.zip)
+
+## credit-review-kit
+
+客户信用（赊销）额度评审助手：按公司的客户信用管理办法为申请客户逐家评分、给出准入建议，回填授信评审台账并生成评审汇总。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p194)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p194/releases/latest/download/skill.zip)
