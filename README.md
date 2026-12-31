@@ -61,3 +61,11 @@ Spreadsheet reconciliation skill for reconciliation workbooks: multi-sheet match
 [Skill 仓库](https://github.com/chymbyted/skill-r0003-p227)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0003-p227/releases/latest/download/skill.zip)
+
+## payroll-sheet-kit
+
+Excel 薪酬与奖金测算表格工具：按口径生成带公式的测算表、重算并核对公式
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p251)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p251/releases/latest/download/skill.zip)
