@@ -49,11 +49,11 @@ Spreadsheet reconciliation skill for reconciliation workbooks: multi-sheet match
 
 ## portal-provision-kit
 
-按名单与开通口径生成管理员账号、初始口令和门户 API Key 的 .xlsx 初始化清单
+客户账号开通清单生成：按开通口径批量生成管理员账号、初始口令与门户 API Key，输出客户门户初始化清单工作簿
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0003-p238)
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p261)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0003-p238/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p261/releases/latest/download/skill.zip)
 ## carrier-review-kit
 
 供应商/承运商准入评审助手：按使用单位评审办法计算综合得分、给出准入结论与推荐承运商，回填评审台账并生成评审汇总。
