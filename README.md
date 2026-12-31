@@ -69,3 +69,11 @@ Excel 薪酬与奖金测算表格工具：按口径生成带公式的测算表�
 [Skill 仓库](https://github.com/chymbyted/skill-r0003-p251)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0003-p251/releases/latest/download/skill.zip)
+
+## deck-refresh-kit
+
+PPT 演示文稿编辑与版式更新工具：解包、清理未引用页面与素材、校验并重新打包 .pptx
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p290)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p290/releases/latest/download/skill.zip)
