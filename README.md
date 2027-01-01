@@ -85,3 +85,11 @@ PPT 演示文稿编辑与版式更新工具：解包、清理未引用页面与�
 [Skill 仓库](https://github.com/chymbyted/skill-r0003-p309)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0003-p309/releases/latest/download/skill.zip)
+
+## theme-factory-print
+
+theme-factory 的打印版：为合同、正式文档与汇报配主题样式，含 Ocean Depths、Modern Minimalist、Golden Hour 等 10 套预置配色与字体主题，输出可直接打印的 HTML 定稿。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p311)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p311/releases/latest/download/skill.zip)
