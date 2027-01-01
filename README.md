@@ -77,3 +77,11 @@ PPT 演示文稿编辑与版式更新工具：解包、清理未引用页面与�
 [Skill 仓库](https://github.com/chymbyted/skill-r0003-p290)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0003-p290/releases/latest/download/skill.zip)
+
+## theme-factory
+
+给文档、报告和 HTML 交付页套用主题样式：内置 10 套预置配色与字体主题（含 Modern Minimalist、Ocean Depths、Tech Innovation 等）。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0003-p309)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0003-p309/releases/latest/download/skill.zip)
